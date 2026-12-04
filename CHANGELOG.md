@@ -1,24 +1,16 @@
 # Changelog
 
-All notable updates to **Third Memory** public releases are documented here.
-
----
-
-## [v1.0.0-beta.2] — 2026-12-04
-
-### Fixed & Improved
-- **Consistent Version Display:** Fixed the leftover `v2.5.0` label inside the First-Launch Agreement modal so every screen displays `v1.0.0-beta.2`.
-- **Clean Public Documentation:** Replaced developer-oriented docs on the public release repository with plain-language user guides and installation steps.
-- **Easier Windows Downloads:** Packaged Windows Portable and Setup installers inside `.zip` archives so browsers download them cleanly without getting stuck on `Unconfirmed`.
+All notable updates to the **Third Memory** app are documented here.
 
 ---
 
 ## [v1.0.0-beta.1] — 2026-12-04
 
 ### Initial Public Beta
-- Private, 100% offline personal journal for Windows (Setup & Portable) and Android (APK).
-- Day-by-day memory timeline, visual memory maps, custom saved boards, and Life Journeys with "Select Memories" linking.
-- Time Vault for sealing letters to your future self.
-- Goals & Growth tracking.
-- Export to Life Book (PDF), Word Document (`.docx` / `.doc`), and Keepsake Certificate PDFs.
-- Portable AES-256-GCM encrypted (Password or 12-word recovery phrase) and Quick `.thirdmemory` backups across Windows and Android.
+- **100% Offline Personal Journal:** Record daily memories, photos, moods, and tags locally on Windows and Android with zero cloud servers or accounts required.
+- **Life Journeys:** Group related memories into personal journeys, add stepping stones directly inside a journey, or link existing memories using the **Select Memories** picker.
+- **Visual Memory Maps & Custom Boards:** Explore memories in interactive map layouts or create, save, and reload your own custom memory boards.
+- **Time Vault:** Write letters to your future self and keep them locked until their scheduled unlock date.
+- **Goals & Growth Tracking:** Track goals (`Dreamed`, `Attempted`, `Lived`), evolution stems, and personal reflections.
+- **Exports & Keepsakes:** Export your story as a printable **Life Book (PDF)**, a formatted **Word Document (`.docx` / `.doc`)**, or custom **Keepsake Certificate PDFs** (with sealed Time Capsules kept private until unlocked).
+- **Encrypted & Portable Backups:** Create password-protected (AES-256-GCM), 12-word recovery phrase, or Quick `.thirdmemory` backups preserving memories, Time Vault capsules, journeys, goals, evolution stems, and custom boards across Windows and Android.

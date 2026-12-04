@@ -8,16 +8,16 @@ Third Memory helps you capture everyday moments, big milestones, photos, and per
 
 ## Download
 
-Get the latest version (`v1.0.0-beta.2`) from the **[Releases page](https://github.com/tjscreation/third-memory/releases/latest)**:
+Get the latest version (`v1.0.0-beta.1`) from the **[Releases page](https://github.com/tjscreation/third-memory/releases/latest)**:
 
-- **Windows (No Installation Needed):** `Third-Memory-v1.0.0-beta.2-Windows-Portable.zip`
+- **Windows (No Installation Needed):** `Third-Memory-v1.0.0-beta.1-Windows-Portable.zip`
   1. Download the `.zip` file.
   2. **Right-click → Extract All...** to a normal folder.
-  3. Open `Third-Memory-v1.0.0-beta.2-Windows-Portable.exe`.
-- **Windows (Full Installer):** `Third-Memory-v1.0.0-beta.2-Windows-Setup.zip`
+  3. Open `Third-Memory-v1.0.0-beta.1-Windows-Portable.exe`.
+- **Windows (Full Installer):** `Third-Memory-v1.0.0-beta.1-Windows-Setup.zip`
   1. Download and extract the `.zip` file.
-  2. Run `Third Memory Setup 1.0.0-beta.2.exe`.
-- **Android:** `Third-Memory-v1.0.0-beta.2-Android.apk`
+  2. Run `Third Memory Setup 1.0.0-beta.1.exe`.
+- **Android:** `Third-Memory-v1.0.0-beta.1-Android.apk`
   1. Download the `.apk` on your Android phone.
   2. Tap to open and allow **"Install unknown apps"** if prompted.
 

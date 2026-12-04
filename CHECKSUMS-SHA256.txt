@@ -1,3 +1,3 @@
-﻿15f386a3eb4a3506ef570bb78a701f01fd706650bedffd62b7f2baeaf79e7765  Third-Memory-v1.0.0-beta.2-Windows-Setup.zip
-94f8c9e47ab2b40f394d2b8f2636aeb7b1e3312f88edef1ee944641d18d29f91  Third-Memory-v1.0.0-beta.2-Windows-Portable.zip
-44502584e7c90df41a5938a01935e0c536aeddec27b88d62dd954fd86faa205d  Third-Memory-v1.0.0-beta.2-Android.apk
+﻿6d463c1c8aeca9c14971585a60fca6d3b48092d615597b75a7da31ce1ef4cdf6  Third-Memory-v1.0.0-beta.1-Windows-Setup.zip
+5e2d5f102daf692f652ce071691b61d9ea447b44cc10fce9361a0194c67b233d  Third-Memory-v1.0.0-beta.1-Windows-Portable.zip
+400d0650b75dcc511037ea8529b88a2b5c08eb5289483a3c888e9b8be6dcc49e  Third-Memory-v1.0.0-beta.1-Android.apk
